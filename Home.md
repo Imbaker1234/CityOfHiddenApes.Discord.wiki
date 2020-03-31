@@ -4,8 +4,6 @@
 
 ## Contents
 
-***
-
 Extended Classes and the Idea Behind Them
 
 Getting Started With Help Attributes
